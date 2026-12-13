@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "reflex-hairline"
-version = "0.3.0"
+version = "0.4.0"
 description = "Hairline's thirty-three isometric line figures that answer the pointer, as Reflex components."
 readme = "README.md"
 license = { text = "MIT" }
@@ -21,7 +21,7 @@ keywords = [
     "interactive",
 ]
 
-dependencies = ["reflex>=0.10.0"]
+dependencies = ["reflex>=0.12.0"]
 
 classifiers = [
     "Development Status :: 4 - Beta",
