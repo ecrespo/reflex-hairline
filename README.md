@@ -12,7 +12,7 @@ uv add reflex-hairline
 
 Reflex installs the npm package (`@lucasmarkes/hairline@0.5.1`) on the next `reflex run`; there is nothing else to set up.
 
-Requires **Python 3.11+** and **Reflex 0.10.0** or newer (Reflex 0.10 dropped Python 3.10).
+Requires **Python 3.11+** and **Reflex 0.12.0** or newer (Reflex 0.10+ requires Python 3.11+).
 
 ## Quick start
 
